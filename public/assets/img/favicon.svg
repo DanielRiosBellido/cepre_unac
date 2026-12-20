@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CEPRE-UNAC">
+  <defs>
+    <linearGradient id="cepreBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0071E3"/>
+      <stop offset="100%" stop-color="#004C9E"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#cepreBg)"/>
+  <path d="M32 10L51 17.5V31.5C51 42.8 42.9 51.3 32 55C21.1 51.3 13 42.8 13 31.5V17.5L32 10Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.2"/>
+  <path d="M32 17L47 23.8L32 30.6L17 23.8L32 17Z" fill="#FFFFFF"/>
+  <path d="M23 28.4V36.4C23 39.2 27 41.5 32 41.5C37 41.5 41 39.2 41 36.4V28.4L32 32.5L23 28.4Z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <path d="M45 25V35.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="45" cy="36.8" r="2.2" fill="#FFFFFF"/>
+  <text x="32" y="50.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="8.2" font-weight="800" letter-spacing="0.8" fill="#FFFFFF" fill-opacity="0.92">UNAC</text>
+</svg>
